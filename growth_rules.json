@@ -1,0 +1,41 @@
+{
+  "posts_to_scan": 15,
+  "max_actions_per_run": 25,
+  "delay_between_calls_sec": 1.5,
+  "max_comment_age_days": 7,
+  "rules": [
+    {
+      "name": "ai_prompt_pack",
+      "keywords": [
+        "prompt",
+        "prompts"
+      ],
+      "public_replies": [
+        "Sent it to your Messenger! Check your message requests if you don't see it.",
+        "Just DMed you the prompt pack!",
+        "Check your inbox—just sent the prompts over."
+      ],
+      "dm_message": "Hey {first_name}! Here is the AI Prompt Pack you asked for:\nhttps://your-link-here.com/prompts\n\nIf you want the full automation toolkit too, reply TOOLKIT anytime."
+    },
+    {
+      "name": "toolkit_offer",
+      "keywords": [
+        "toolkit",
+        "guide",
+        "template",
+        "free"
+      ],
+      "public_replies": [
+        "Just sent the toolkit link to your DMs!",
+        "Check your Messenger—just dropped the link for you."
+      ],
+      "dm_message": "Hey {first_name}! Here's the toolkit & template link:\nhttps://your-link-here.com/toolkit\n\nLet me know if you have any questions setting it up!"
+    }
+  ],
+  "winner_weights": {
+    "shares": 5,
+    "comments": 3,
+    "keyword_hits": 4,
+    "reactions": 1
+  }
+}
