@@ -5,31 +5,22 @@
   "max_comment_age_days": 7,
   "rules": [
     {
-      "name": "ai_prompt_pack",
+      "name": "gumroad_toolkit_offer",
       "keywords": [
         "prompt",
-        "prompts"
-      ],
-      "public_replies": [
-        "Sent it to your Messenger! Check your message requests if you don't see it.",
-        "Just DMed you the prompt pack!",
-        "Check your inbox—just sent the prompts over."
-      ],
-      "dm_message": "Hey {first_name}! Here is the AI Prompt Pack you asked for:\nhttps://your-link-here.com/prompts\n\nIf you want the full automation toolkit too, reply TOOLKIT anytime."
-    },
-    {
-      "name": "toolkit_offer",
-      "keywords": [
+        "prompts",
         "toolkit",
         "guide",
         "template",
-        "free"
+        "free",
+        "link"
       ],
       "public_replies": [
-        "Just sent the toolkit link to your DMs!",
-        "Check your Messenger—just dropped the link for you."
+        "Sent it to your Messenger! Check your message requests if you don't see it.",
+        "Just DMed you the link!",
+        "Check your inbox—just dropped it for you."
       ],
-      "dm_message": "Hey {first_name}! Here's the toolkit & template link:\nhttps://your-link-here.com/toolkit\n\nLet me know if you have any questions setting it up!"
+      "dm_message": "Hey {first_name}! Here is the link you asked for:\nhttps://zameermir.gumroad.com/l/gbbyj\n\nLet me know if you have any questions!"
     }
   ],
   "winner_weights": {
